@@ -1,11 +1,13 @@
 Welcome to the eecs441-travel-scrapbook wiki!
 
-# 1. Getting Started
+## Table of Contents
 
-# 2. Model and Engine
+1. Getting Started
 
-# 3. APIs and Controller
+2. Model and Engine
 
-# 4. View UI/UX
+3. APIs and Controller
 
-# 5. Team Roster 
+4. View UI/UX
+
+5. Team Roster 

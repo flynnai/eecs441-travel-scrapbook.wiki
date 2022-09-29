@@ -1,6 +1,6 @@
 Welcome to the eecs441-travel-scrapbook wiki!
 
-## Table of Contents
+### Table of Contents
 
 1. Getting Started
 

@@ -2,7 +2,7 @@ Welcome to the eecs441-travel-scrapbook wiki!
 
 ### Table of Contents
 
-0. Getting Started
+0. [Getting Started](https://github.com/flynnai/eecs441-travel-scrapbook/wiki/0.-Getting-Started)
 
 1. Model and Engine
 

@@ -8,6 +8,6 @@ Welcome to the eecs441-travel-scrapbook wiki!
 
 2. [APIs and Controller](https://github.com/flynnai/eecs441-travel-scrapbook/wiki/2.-APIs-and-Controller)
 
-3. [View UI/UX](https://github.com/flynnai/eecs441-travel-scrapbook/wiki/3.-View-UI-UX)
+3. [View UI/UX](https://github.com/flynnai/eecs441-travel-scrapbook/wiki/3.-View-UIUX)
 
 4. [Team Roster](https://github.com/flynnai/eecs441-travel-scrapbook/wiki/4.-Team-Roster)
